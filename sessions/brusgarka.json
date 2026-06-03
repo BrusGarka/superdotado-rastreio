@@ -1,0 +1,18 @@
+{
+  "id": "brusgarka",
+  "label": "BrusGarka",
+  "completedAt": "2026-06-03",
+  "scale": "Escala de Avaliação de Superdotação em Adultos (Silverman / Cousseau 2023)",
+  "answers": [
+    5, 5, 5, 3, 5, 5, 5, 5, 5, 5, 5, 4, 3, 4, 5, 1, 1, 3, 5, 4, 4, 5, 5, 5, 5, 3, 2, 3, 4, 5, 5, 5, 3, 3, 4, 4, 5, 5
+  ],
+  "report": {
+    "total": 158,
+    "altas": 28,
+    "media": 4.16,
+    "pct": 74,
+    "verdict": "Alta probabilidade de superdotação",
+    "desc": "Silverman considera que se, no mínimo, 25 questões forem marcadas como 4 ou 5 (66%), há uma grande probabilidade de que a pessoa seja superdotada.",
+    "textBoxHtml": "<p>Se você gabaritou as 7 características sugeridas para a elaboração do seu inventário pessoal e respondeu com notas 4 ou 5 em mais de 25 questões desta escala de superdotação, é altamente recomendável que você busque uma avaliação profissional para identificar a superdotação.</p><p>Costumo afirmar que, embora o processo de avaliação da superdotação não se configure como uma terapia, quando conduzido por um profissional sensível e comprometido, revela-se profundamente terapêutico, devido às transformações que proporciona ao ressignificar diversos episódios da vida.</p>"
+  }
+}
